@@ -1,0 +1,74 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# System files
+.antigravity/
+.cache/
+.chocolatey/
+.codeium/
+.codex/
+.conda/
+.config/
+.gemini/
+.gitconfig
+.ipynb_checkpoints/
+.ipython/
+.jupyter/
+.kivy/
+.ssh/
+AppData/
+3D Objects/
+Documents/
+Downloads/
+Favorites/
+IntelGraphicsProfiles/
+NTUSER.DAT*
+OneDrive/
+Saved Games/
+Videos/
+__pycache__/
+ntuser.dat*
+ntuser.ini
+package-lock.json
+Ambiente de Impressão/
+Ambiente de Rede/
+Configurações Locais/
+Cookies/
+Dados de Aplicativos/
+Menu Iniciar/
+Meus Documentos/
+Modelos/
+Recent/
+SendTo/
+
+# Other projects
+../booking-buddy/
+../ft_matheus/
+../l.a.-construtora-ra-zes-de-confian-a/
+../project-creator-hub/
+../site_clientes/
+../templatemo_568_digimedia/
+../pagehome/
+../teste/
